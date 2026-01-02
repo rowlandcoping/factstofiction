@@ -1,0 +1,59 @@
+form    
+{
+background-color: #EEEEEE;
+margin:auto;
+position:relative;
+width:385px;
+height:495px;
+line-height: 100%;
+font-size: 1.0em;
+font-weight: bold;
+color: #2e3049;
+text-decoration: none;
+padding:10px;
+border: 1px solid #2e3049;
+border: inset 1px solid #333;
+}
+
+textarea:focus, input:focus 
+{
+border: 1px solid #09C;
+}
+
+input    
+{
+width:375px;
+display:block;
+border: 1px solid ;
+height: 25px;
+}
+
+textarea
+{
+width:375px;
+height:150px;
+display:block;
+}
+
+input.button 
+{
+background:#2e3049;
+color:#EEEEEE;
+border: 2px solid #5b5663;
+}
+input.button:hover 
+{
+background:#2e3049;
+color:#a4ff15;
+border: 2px solid #a4ff15;
+}
+p.form
+{
+color:#2e3049;
+}
+p.title
+{
+font-size: 1.4em;
+text-decoration: underline;
+margin: 0px 0px 30px 0px;
+}

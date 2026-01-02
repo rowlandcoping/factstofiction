@@ -1,0 +1,484 @@
+[20-Mar-2024 22:10:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[29-Mar-2024 02:43:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[30-Mar-2024 12:23:59 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[30-Mar-2024 12:23:59 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[30-Mar-2024 12:23:59 UTC] PHP Warning:  include(): Failed opening 'linkrel/linkremove.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[30-Mar-2024 12:23:59 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[30-Mar-2024 12:23:59 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[30-Mar-2024 12:23:59 UTC] PHP Warning:  include(): Failed opening 'linkrel/novelslink.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[07-May-2024 22:03:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[04-Jun-2024 09:58:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[10-Jun-2024 07:01:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[08-Jul-2024 11:39:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Jul-2024 09:26:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Jul-2024 23:25:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[12-Jul-2024 04:35:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Jul-2024 08:36:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[24-Jul-2024 02:25:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[09-Aug-2024 09:20:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Aug-2024 01:32:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[14-Aug-2024 07:35:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[21-Aug-2024 09:16:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[06-Sep-2024 05:32:11 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract2.php on line 273
+[06-Sep-2024 05:32:11 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract2.php on line 273
+[06-Sep-2024 05:32:11 UTC] PHP Warning:  include(): Failed opening 'linkrel/linkremove.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract2.php on line 273
+[06-Sep-2024 05:32:11 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract2.php on line 274
+[06-Sep-2024 05:32:11 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract2.php on line 274
+[06-Sep-2024 05:32:11 UTC] PHP Warning:  include(): Failed opening 'linkrel/novelslink.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract2.php on line 274
+[07-Sep-2024 03:57:14 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[07-Sep-2024 03:57:14 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[07-Sep-2024 03:57:14 UTC] PHP Warning:  include(): Failed opening 'linkrel/linkremove.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[07-Sep-2024 03:57:14 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[07-Sep-2024 03:57:14 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[07-Sep-2024 03:57:14 UTC] PHP Warning:  include(): Failed opening 'linkrel/novelslink.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[10-Sep-2024 12:38:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Sep-2024 00:07:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[15-Sep-2024 21:41:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[02-Oct-2024 03:43:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Oct-2024 06:06:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[17-Oct-2024 20:33:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[18-Oct-2024 11:57:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[21-Oct-2024 08:48:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[26-Oct-2024 20:09:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[27-Oct-2024 08:04:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[10-Nov-2024 15:15:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Nov-2024 18:35:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[16-Nov-2024 01:06:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[16-Nov-2024 15:02:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[21-Nov-2024 02:18:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[21-Nov-2024 04:10:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[24-Nov-2024 06:05:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[29-Nov-2024 00:15:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[01-Dec-2024 22:28:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[07-Dec-2024 19:08:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[09-Dec-2024 03:05:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[16-Dec-2024 01:14:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[16-Dec-2024 01:56:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[17-Dec-2024 04:30:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[20-Dec-2024 23:27:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[22-Dec-2024 00:46:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[02-Jan-2025 19:21:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[04-Jan-2025 21:16:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[08-Jan-2025 08:20:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[08-Jan-2025 10:20:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[09-Jan-2025 07:46:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[15-Jan-2025 19:35:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[17-Jan-2025 07:12:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[17-Jan-2025 18:01:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[18-Jan-2025 05:36:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[19-Jan-2025 02:41:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[19-Jan-2025 07:43:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[23-Jan-2025 18:45:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[24-Jan-2025 03:00:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[25-Jan-2025 00:37:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[01-Feb-2025 08:54:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[04-Feb-2025 20:26:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[05-Feb-2025 07:50:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[12-Feb-2025 02:11:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[20-Feb-2025 14:43:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[02-Mar-2025 08:39:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[04-Mar-2025 12:15:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[09-Mar-2025 20:11:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Mar-2025 04:54:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Mar-2025 06:06:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[18-Mar-2025 18:43:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[23-Mar-2025 19:07:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[12-Apr-2025 04:53:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[20-Apr-2025 20:36:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[20-Apr-2025 23:28:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[24-Apr-2025 21:50:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[03-May-2025 09:20:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[17-May-2025 04:26:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[18-May-2025 08:41:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[18-May-2025 18:12:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[19-May-2025 00:58:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[22-May-2025 23:51:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[09-Jun-2025 06:00:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[15-Jun-2025 12:34:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[15-Jun-2025 18:18:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[05-Jul-2025 01:25:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[08-Jul-2025 12:34:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[10-Jul-2025 04:56:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Jul-2025 20:04:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Jul-2025 23:07:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[22-Jul-2025 20:21:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Aug-2025 01:47:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Aug-2025 07:55:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[31-Aug-2025 06:58:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Sep-2025 10:14:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Sep-2025 10:14:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Sep-2025 10:14:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Sep-2025 12:55:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[11-Sep-2025 21:16:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[12-Sep-2025 08:33:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[12-Sep-2025 16:35:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[14-Sep-2025 03:33:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[21-Sep-2025 22:28:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[23-Sep-2025 03:17:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[24-Sep-2025 09:36:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[25-Sep-2025 01:53:34 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[25-Sep-2025 01:53:34 UTC] PHP Warning:  include(linkrel/linkremove.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[25-Sep-2025 01:53:34 UTC] PHP Warning:  include(): Failed opening 'linkrel/linkremove.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 301
+[25-Sep-2025 01:53:34 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[25-Sep-2025 01:53:34 UTC] PHP Warning:  include(linkrel/novelslink.php): failed to open stream: No such file or directory in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[25-Sep-2025 01:53:34 UTC] PHP Warning:  include(): Failed opening 'linkrel/novelslink.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear:/home/cookeryc/public_html') in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/extract1.php on line 302
+[25-Sep-2025 06:45:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[10-Oct-2025 17:07:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[10-Oct-2025 22:35:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[23-Oct-2025 00:43:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[08-Nov-2025 20:52:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[09-Nov-2025 12:17:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[09-Nov-2025 12:32:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[26-Nov-2025 06:39:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[28-Nov-2025 13:47:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Dec-2025 11:48:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[13-Dec-2025 17:46:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[27-Dec-2025 06:14:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[30-Dec-2025 04:54:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[01-Jan-2026 21:35:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3
+[02-Jan-2026 08:51:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/scifi/genesis/contactform.php on line 3

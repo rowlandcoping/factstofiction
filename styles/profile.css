@@ -1,0 +1,59 @@
+
+p.title
+{
+font-size: 1.7em;
+padding: 6px 0px 2px 8px;
+margin: 0px 0px 0px 0px;
+}
+
+div.text
+{
+width:95%;
+}
+div.segment
+{
+width:100%;
+min-height: 130px;
+padding: 0px 50px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+div.linethin2
+{
+width:341px;
+background:url('/images/linethin.png') repeat-x;
+height:2px;
+}
+
+div.linevertthick
+{
+height:95%;
+}
+
+#contact {position:relative; margin: 5px 0px 5px 10px;padding:0; height:41px; width:95%;}
+#contact li {margin: px 10px 0px px;;padding:0; list-style:none; position:absolute;display:block;font-size: 1.3em}
+#contact li, #contact a {height:42px;display:block;}
+
+#envelope{left:20px;width:65px;background:url('/images/contact.png') 0px 0px;}
+#line1 {left:124px;top:6px;}
+#envelope a:hover{background:url('/images/contact.png') 65px 0px;}
+#envelopetext{left:170px;top:10px;}
+
+
+#linkedin {position:relative; margin: 10px 0px 0px 0px;padding:0; height:41px; width:95%;}
+#linkedin li {margin:0;padding:0; list-style:none; position:absolute;display:block;font-size: 1.3em}
+
+#linkedin{left:4px;}
+#line2 {left:131px;top:0px;}
+#linkedintext{left:147px; top:4px;}
+
+
+
+
+
+
+
+
+
+
+

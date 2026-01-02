@@ -1,0 +1,53 @@
+/*main sections - main*/
+
+p.title
+{
+font-size: 1.6em;
+line-height: 120%;
+padding: 15px 0px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+a
+{
+color:#000080;
+} 
+
+p.precis
+{
+padding: 0px 0px 10px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+
+div.segmentimage
+
+{
+width:150px;
+text-align:middle;
+float:left;
+margin: 15px 30px 10px 0px;
+}
+
+div.segment
+{
+
+padding: 0px 50px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

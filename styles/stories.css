@@ -1,0 +1,46 @@
+/*main sections - main*/
+
+p.title
+{
+font-size: 1.6em;
+line-height: 120%;
+padding: 10px 0px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+p.jumpto
+{
+word-spacing:1px;
+}
+
+p.chapter
+{
+font-size: 1.25em;
+padding: 0px 0px 0px 0px;
+line-height: 50%;
+}
+
+p.maintitle
+{
+font-size: 1.15em;
+line-height: 100%;
+}
+
+/*main text*/
+
+div.main
+{
+}
+
+
+
+/*menu layout - sub-sections*/
+
+
+#literary{left:0px; width:118px; top:2px;}
+#scifi{left:118px;width:100px;top:2px;}
+#other {left:210px;width:118px;top:2px;}
+#novellas {left:330px;width:118px;top:2px;}
+
+#line1 {top:0px; left:120px; width:1px;}
+#line2 {top:0px; left:218px;width:1px;}
+#line3 {top:0px; left:320px;width:1px;}

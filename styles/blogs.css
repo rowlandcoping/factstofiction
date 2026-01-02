@@ -1,0 +1,41 @@
+/*main sections - main*/
+
+p.title
+{
+font-size: 1.6em;
+line-height: 120%;
+padding: 10px 0px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+div.segmentimage
+
+{
+float:left;
+margin: 15px 30px 10px 0px;
+}
+
+/*menu layout - sub-sections*/
+
+#blogs{left:0px; width:118px; top:2px;}
+#websites{left:120px;width:118px;top:2px;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

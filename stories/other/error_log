@@ -1,0 +1,276 @@
+[21-Mar-2024 05:55:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[31-Mar-2024 15:51:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[27-Apr-2024 13:33:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[07-May-2024 06:24:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[29-May-2024 02:00:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[09-Jun-2024 17:25:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[02-Jul-2024 20:19:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Jul-2024 07:55:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Jul-2024 09:16:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[12-Jul-2024 04:32:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[13-Jul-2024 15:39:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[03-Aug-2024 22:38:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Aug-2024 01:32:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[14-Aug-2024 05:18:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[21-Aug-2024 08:08:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[04-Sep-2024 20:25:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[10-Sep-2024 14:20:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[15-Sep-2024 17:12:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[02-Oct-2024 03:48:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[07-Oct-2024 18:00:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[17-Oct-2024 20:30:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[18-Oct-2024 07:55:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[21-Oct-2024 08:40:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[26-Oct-2024 20:10:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[27-Oct-2024 08:04:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[28-Oct-2024 16:48:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Nov-2024 08:40:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[21-Nov-2024 04:25:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[07-Dec-2024 19:11:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[15-Dec-2024 16:52:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[20-Dec-2024 18:55:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[02-Jan-2025 19:04:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[18-Jan-2025 06:22:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[24-Jan-2025 05:38:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[01-Feb-2025 08:54:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[05-Feb-2025 07:53:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[12-Feb-2025 02:15:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[25-Feb-2025 16:26:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[08-Mar-2025 03:35:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[24-Mar-2025 03:34:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[24-Mar-2025 04:59:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[12-Apr-2025 20:24:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[20-Apr-2025 05:41:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[26-Apr-2025 02:15:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[26-Apr-2025 03:56:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[23-May-2025 23:35:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[24-May-2025 05:04:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[21-Jun-2025 10:11:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[21-Jun-2025 12:56:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[19-Jul-2025 09:48:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[19-Jul-2025 10:43:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[16-Aug-2025 18:39:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Sep-2025 10:14:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Sep-2025 10:14:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Sep-2025 10:14:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[17-Sep-2025 01:54:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[17-Sep-2025 10:12:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Oct-2025 07:02:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Oct-2025 07:02:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[11-Oct-2025 07:02:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[16-Oct-2025 06:38:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[16-Oct-2025 08:35:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[22-Oct-2025 17:16:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[15-Nov-2025 18:05:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[15-Nov-2025 23:38:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[25-Nov-2025 08:11:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[27-Nov-2025 12:13:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[19-Dec-2025 15:07:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3
+[19-Dec-2025 17:51:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/other/contactform.php on line 3

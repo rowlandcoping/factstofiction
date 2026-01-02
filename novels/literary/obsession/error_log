@@ -1,0 +1,272 @@
+[21-Mar-2024 05:33:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[31-Mar-2024 23:26:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[07-May-2024 22:55:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[04-Jun-2024 11:03:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[10-Jun-2024 08:57:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[08-Jul-2024 08:25:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[10-Jul-2024 05:50:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[10-Jul-2024 06:00:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Jul-2024 08:03:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[12-Jul-2024 04:32:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[13-Jul-2024 18:35:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[24-Jul-2024 14:13:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[09-Aug-2024 02:19:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Aug-2024 01:32:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[14-Aug-2024 12:32:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[21-Aug-2024 09:18:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[09-Sep-2024 19:03:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[10-Sep-2024 18:12:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[15-Sep-2024 23:59:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[02-Oct-2024 03:43:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[13-Oct-2024 02:11:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[17-Oct-2024 20:30:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[18-Oct-2024 11:12:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[21-Oct-2024 08:46:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[26-Oct-2024 20:09:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[27-Oct-2024 08:13:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[28-Oct-2024 18:34:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[16-Nov-2024 09:44:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[20-Nov-2024 19:59:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[07-Dec-2024 19:04:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[15-Dec-2024 13:01:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[21-Dec-2024 00:53:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[02-Jan-2025 19:24:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[18-Jan-2025 08:05:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[24-Jan-2025 08:52:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[01-Feb-2025 09:06:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[05-Feb-2025 07:55:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[12-Feb-2025 02:15:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[08-Mar-2025 01:23:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[18-Mar-2025 19:50:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[18-Mar-2025 19:57:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[17-Apr-2025 01:25:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[20-Apr-2025 23:26:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[21-Apr-2025 00:43:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[29-Apr-2025 14:09:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[16-May-2025 05:11:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[18-May-2025 10:16:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[18-May-2025 18:10:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[15-Jun-2025 18:57:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[15-Jun-2025 19:07:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[13-Jul-2025 16:43:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[13-Jul-2025 22:58:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Aug-2025 03:49:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Aug-2025 13:31:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Sep-2025 10:14:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Sep-2025 10:14:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Sep-2025 10:15:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Sep-2025 19:37:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[11-Sep-2025 20:21:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[10-Oct-2025 20:07:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[10-Oct-2025 21:12:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[23-Oct-2025 01:20:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[09-Nov-2025 18:07:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[09-Nov-2025 18:13:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[13-Nov-2025 07:26:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[26-Nov-2025 22:19:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[13-Dec-2025 10:02:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3
+[13-Dec-2025 19:07:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/novels/literary/obsession/contactform.php on line 3

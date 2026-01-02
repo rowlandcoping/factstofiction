@@ -1,0 +1,82 @@
+p.date
+
+{
+font-size: 1.3em;
+line-height: 20%;
+padding: 10px 0px 0px 0px;
+margin: 0px 0px 0px 0px;
+color:#000080;
+}
+
+p.precis
+{
+overflow:none;
+padding: 25px 0px 15px 0px;
+}
+h2.atitle
+{
+font-size: 1.55em;
+line-height: 110%;
+padding: 10px 0px 10px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+div.intro p
+{
+line-height: 110%;
+}
+
+div.intro p.date
+
+{
+color:#000000;
+font-size: 1.3em;
+line-height: 100%;
+padding: 0px 0px 10px 0px;
+}
+
+div.segment
+{
+width:94%;
+min-height: 130px;
+padding: 0px 30px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+div.linethin
+{
+background:url('/images/linethin.png') repeat-x;
+height:2px;
+}
+div.linethin2
+{
+width: 470px;
+background:url('/images/linethin.png') repeat-x;
+height:2px;
+}
+
+div.linevertthick
+{
+height:98%;
+}
+
+/*menu layout - sub-sections*/
+
+#general{left:0px; width:125px; top:2px;}
+#politics{left:120px;width:125px;top:2px;}
+#sport {left:230px;width:110px;top:2px;}
+#lifestyle{left:330px; width:130px; top:2px;}
+#academic{left:463px;width:130px;top:2px;}
+
+#line1 {top:0px; left:125px; width:1px;}
+#line2{top:0px; left:238px;width:1px;}
+#line3{top:0px; left:330px;width:1px;}
+#line4{top:0px; left:458px;width:1px;}
+
+
+
+
+
+
+
+

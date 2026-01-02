@@ -1,0 +1,51 @@
+a:active, a:focus {
+   outline: none;
+  }
+
+body{background:#4f99a4 url('/images/background.png') no-repeat;}
+
+div.container {position:absolute; left:0px; top:0px;}
+
+
+div.menu 
+{
+position:relative;
+}
+
+#menutop{position:relative;top:75px;}
+#menutop li{margin:0;padding:0;list-style:none;position:absolute;}
+#menutop li, #menutop a{height:125px;display:block;}
+
+#menumid{position:relative;top:250px;}
+#menumid li{margin:0;padding:0;list-style:none;position:absolute;}
+#menumid li, #menumid a{height:125px;display:block;}
+
+
+#menubot{position:relative;top:425px;}
+#menubot li{margin:0;padding:0;list-style:none;position:absolute;}
+#menubot li, #menubot a{height:125px;display:block;}
+
+#profile{left:368px;width:293px;}
+#profile{background:url('/images/menuspr.png') 0px -756px;}
+#profile a:hover{background: url('/images/menuspr.png') -294px -756px;}
+
+#novels{left:368px;width:293px;}
+#novels{background:url('/images/menuspr.png') 0px -630px;}
+#novels a:hover{background: url('/images/menuspr.png') -294px -630px;}
+
+#stories {left:368px;width:293px;}
+#stories {background:url('/images/menuspr.png') 0px -504px;}
+#stories a:hover{background: url('/images/menuspr.png') -294px -504px;}
+
+
+#online{left:0px;width:293px;}
+#online{background:url('/images/menuspr.png') 0px -378px;}
+#online a:hover{background: url('/images/menuspr.png') -294px -378px;}
+
+#articles{left:0px;width:293px;}
+#articles{background:url('/images/menuspr.png') 0px -252px;}
+#articles a:hover{background: url('/images/menuspr.png') -294px -252px;}
+
+#links {left:0px;width:293px;}
+#links {background:url('/images/menuspr.png') 0px -126px;}
+#links a:hover{background: url('/images/menuspr.png') -294px -126px;}

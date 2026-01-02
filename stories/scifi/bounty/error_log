@@ -1,0 +1,280 @@
+[21-Mar-2024 09:35:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[01-Apr-2024 00:46:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[26-Apr-2024 22:50:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[07-May-2024 19:34:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[28-May-2024 07:52:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[09-Jun-2024 22:20:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[03-Jul-2024 04:56:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[10-Jul-2024 05:55:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Jul-2024 07:58:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Jul-2024 09:20:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Jul-2024 23:25:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[12-Jul-2024 04:34:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[13-Jul-2024 22:01:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[03-Aug-2024 16:51:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Aug-2024 01:38:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[14-Aug-2024 06:37:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[21-Aug-2024 08:48:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[04-Sep-2024 14:02:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[13-Sep-2024 02:00:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[15-Sep-2024 21:34:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[02-Oct-2024 03:47:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[07-Oct-2024 19:41:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[17-Oct-2024 20:30:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[18-Oct-2024 18:06:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[21-Oct-2024 08:46:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[26-Oct-2024 20:16:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[27-Oct-2024 08:04:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Nov-2024 12:14:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[21-Nov-2024 01:01:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[07-Dec-2024 19:03:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[15-Dec-2024 21:59:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[21-Dec-2024 07:10:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[02-Jan-2025 19:27:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[18-Jan-2025 05:44:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[18-Jan-2025 11:15:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[01-Feb-2025 08:55:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[01-Feb-2025 18:48:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[05-Feb-2025 07:51:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[12-Feb-2025 02:12:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[07-Mar-2025 13:25:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[18-Mar-2025 11:58:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[18-Mar-2025 13:43:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[14-Apr-2025 21:21:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[20-Apr-2025 19:42:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[21-Apr-2025 01:43:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[18-May-2025 17:22:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[18-May-2025 21:13:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[20-May-2025 02:30:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[15-Jun-2025 09:55:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[15-Jun-2025 11:44:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[16-Jun-2025 01:59:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[13-Jul-2025 14:45:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[13-Jul-2025 22:17:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Aug-2025 00:56:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Aug-2025 00:59:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Sep-2025 05:37:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Sep-2025 10:14:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Sep-2025 10:14:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Sep-2025 10:14:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Sep-2025 12:09:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[24-Sep-2025 21:23:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[10-Oct-2025 15:26:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[10-Oct-2025 16:24:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[22-Oct-2025 17:15:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[09-Nov-2025 11:49:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[09-Nov-2025 14:17:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[25-Nov-2025 14:42:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[11-Dec-2025 21:50:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[13-Dec-2025 07:53:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3
+[13-Dec-2025 11:06:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/cookeryc/public_html/factstofiction.co.uk/stories/scifi/bounty/contactform.php on line 3

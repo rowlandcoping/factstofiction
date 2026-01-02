@@ -1,0 +1,231 @@
+body
+{ 
+font-family: calibri;
+font-size: 1.05em;
+}
+
+a:active, a:focus {
+   outline: none;
+  }
+  
+  a,img
+
+{ 
+border:none;
+}
+
+
+
+
+/*lines and spacing*/
+
+
+div.linethick
+{
+width:95%;
+background:url('/images/linethick.png') repeat-x;
+height:6px;
+}
+
+div.linethin
+{
+width:95%;
+background:url('/images/linethin.png') repeat-x;
+height:2px;
+}
+
+div.linevertthick
+{
+height:95%;
+position:absolute;
+right:45px;
+width:6px;
+background:url('/images/linevertthick.png') repeat-y;
+}
+
+
+
+/*container*/
+
+div.container
+{
+height:100%;
+}
+
+div.right
+{
+position:absolute;
+right:6px;
+width:155px;
+}
+
+div.main
+{
+position:absolute;
+left:0px;right:140px;
+padding: 10px 30px 13px 50px;
+margin: 0px 0px 30px 0px;
+color:#000000;
+background-color:#ffffff;
+}
+
+/*main sections*/
+/*main sections - main*/
+
+div.segment
+{
+overflow:hidden;
+min-height: 130px;
+padding: 0px 50px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+div.segmentimage
+
+{
+
+vertical-align:top;
+float:right;
+text-align:left;
+margin: 10px 20px 10px 0px;
+}
+
+/* p.title
+{
+font-size: 1.6em;
+line-height: 120%;
+}   
+Replaced with Headline styles, below */
+
+h2.title
+{
+font-size: 1.6em;
+line-height: 20%;
+font-weight: normal;
+}
+
+h1.title 
+{
+font-size: 1.6em;
+line-height: 40%;
+font-weight: normal;
+}
+
+
+/*main sections - right*/
+
+div.logosec
+{
+overflow:hidden;
+padding: 17px 0px 28px 0px;
+margin: 0px 0px 0px 0px;
+height:150px;
+}
+
+
+div.links
+{
+text-align:center;
+}
+div.text
+
+{
+}
+
+h1.showsec
+{
+
+padding: 7px 0px 7px 0px;
+margin: 0px 0px 0px 0px;
+text-align:center;
+font-size: 1.35em;
+font-weight: normal;
+}
+
+
+/*menu layout*/
+
+div.logo
+{
+width:95%;
+height:90px;
+}
+
+div.sections
+{
+overflow:hidden;
+height:43px; 
+width:95%;
+background-color:#b0b0b0;
+}
+
+div.menubar
+{
+
+overflow:hidden;
+background-color:#eeeeee;
+width:95%;
+height:88px;
+
+}
+
+/*menu layout - sub-sections*/
+
+#articsec{position:relative; left:0px; top:5px; margin: 0;padding: ; text-align:center;}
+#articsec li{margin: 0;padding:0;list-style:none;position:absolute;}
+#articsec li, #articsec a {display:block; font-size: 1.20em; vertical-align:middle; text-decoration:none;color:#000000;}
+#articsec a:hover {color:#a4ff15;}
+
+
+/*menu layout - download options*/
+
+
+
+#formats {margin:0;  padding:3px 0px 2px 0px; height:35px; position:relative;}
+#formats li {margin:10;padding:0; list-style:none; position:absolute;display:block;font-size: 0.8em;}
+#pdf{top:4px;left:12px;}
+#pdfline {top:3px; left:152px;}
+#pdftext{left:60px;text-align:center;}
+
+#kindle{top:4px;left:165px;}
+#kindleline {top:3px; left:315px}
+#kindletext{left:210px;text-align:center;}
+
+#envelope2{top:4px; left:325px; height: 30px; width:30px;}
+#contacttext2{left:370px;text-align:center;}
+
+
+
+/*menu layout - menu icons*/
+
+
+#menusmall{position:relative;top:10px; left:8px;padding:0;margin: 0;}
+#menusmall li{margin:0;padding:0;list-style:none;position:absolute;}
+#menusmall li, #menusmall a{height:70px;display:block;}
+
+
+#profile{left:0px;width:71px;}
+#profile{background:url('/images/menusprsmall.png') 0px -225px;}
+#profile a:hover{left:-1px;width:71px;background: url('/images/menusprsmall.png') -75px -225px;}
+
+#novels{left:90px;width:71px;}
+#novels{background:url('/images/menusprsmall.png') -150px -150px;}
+#novels a:hover{left:90px;width:70px;background: url('/images/menusprsmall.png') -225px -150px;}
+
+#stories {left:180px;width:70px;}
+#stories {background:url('/images/menusprsmall.png')0px -150px;}
+#stories a:hover{left:179px;width:70px;background: url('/images/menusprsmall.png') -75px -150px;}
+
+
+#online{left:270px;width:70px;}
+#online{background:url('/images/menusprsmall.png') -150px -75px;}
+#online a:hover{left:270px;width:70px;background: url('/images/menusprsmall.png') -225px -75px;}
+
+#articles{left:360px;width:70px;}
+#articles{background:url('/images/menusprsmall.png')0px -75px;}
+#articles a:hover{left:359px;width:71px; background: url('/images/menusprsmall.png') -75px -75px;}
+
+#links {left:450px;width:70px;}
+#links {background:url('/images/menusprsmall.png') -150px -0px;}
+#links a:hover{left:450px;width:70px; background: url('/images/menusprsmall.png') -225px -0px;}
+

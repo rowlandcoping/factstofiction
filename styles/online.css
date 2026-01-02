@@ -1,0 +1,124 @@
+/*main sections - main*/
+
+
+div.container
+{
+position:relative;
+width:1200px;
+margin:auto;
+}
+
+div.main
+{
+width:1000px;
+}
+
+div.text
+{
+width:95%;
+}
+div.segment
+{
+width:100%;
+min-height: 130px;
+padding: 0px 0px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+div.linethin2
+{
+width:950px;
+background:url('/images/linethin.png') repeat-x;
+height:2px;
+}
+
+div.linevertthick
+{
+height:95%;
+right:50px;
+}
+
+
+li.title
+{
+font-size: 1.15em;
+left:180px;
+text-align:center;
+}
+li.text
+{
+font-size: 0.9em;
+left:362px;
+}
+
+
+#line1 {left:115px; width:1px;}
+
+
+li.line2
+
+{
+left:155px;top:5px;
+}
+
+li.line3
+{
+left:340px;top:5px;
+}
+
+/* Category Menu */
+
+#blogs{left:0px; width:118px; top:2px;}
+#websites{left:110px;width:118px;top:2px;}
+#line1 {top:0px; left:103px; width:1px;}
+
+
+/*Link positioning*/
+
+#max {position:relative; margin: 10px 0px 10px 0px;padding:0; height:60px; width:950px;}
+#max li {margin:0;padding:0; list-style:none; position:absolute;display:block;}
+#max li.line2{left:168px;top:15px;}
+#max li.line3{left:377px;top:15px;}
+
+#maxli{top:5px;left:50px;}
+#maxtitle{left:199px;top:21px;}
+#maxtext{left:400px;top:15px;}
+
+
+
+#roadtrip {position:relative; margin: 10px 0px 10px 0px;padding:0; height:70px; width:950px;}
+#roadtrip li {margin:0;padding:0; list-style:none; position:absolute;display:block;}
+#roadtrip li.line2{left:168px;top:18px;}
+#roadtrip li.line3{left:377px;top:18px;}
+
+#roadtripli{left:29px;top:4px;}
+#roadtriptitle{left:203px;top:0px;}
+#roadtriptext{left:400px;top:17px;}
+
+#cookery {position:relative; margin: 10px 0px 10px 0px;padding:0; height:97px; width:950px;}
+#cookery li {margin:0;padding:0; list-style:none; position:absolute;display:block;}
+#cookery li.line2{top:28px;left:168px;}
+#cookery li.line3{top:28px;left:377px;}
+
+#cookeryli{left:10px;top:28px;}
+#cookerytitle{left:213px; top:32px;}
+#cookerytext{left:400px; top:8px;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

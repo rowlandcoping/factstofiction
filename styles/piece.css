@@ -1,0 +1,52 @@
+/*main sections - main*/
+
+h2.ptitle
+{
+font-size: 1.6em;
+line-height: 60%;
+}
+
+div.segment
+{
+width:95%;
+min-height: 130px;
+padding: 0px 30px 0px 0px;
+margin: 0px 0px 0px 0px;
+}
+
+div.formats
+{
+overflow:hidden; width:470px;
+}
+
+div.linethin2
+{
+width: 470px;
+background:url('/images/linethin.png') repeat-x;
+height:2px;
+}
+
+div.linevertthick
+{
+height:98%;
+}
+/*menu layout - sub-sections*/
+
+#articsec{position:relative; left:0px; top:5px; margin: 0;padding: ; text-align:center;}
+#articsec li{margin: 0;padding:0;list-style:none;position:absolute;}
+#articsec li, #articsec a {display:block; font-size: 1.20em; vertical-align:middle; text-decoration:none;color:#000000;}
+#articsec a:hover {color:#a4ff15;}
+
+
+#line1 {top:0px; left:120px; width:1px;}
+#line2{top:0px; left:243px;width:1px;}
+#line3{top:0px; left:355px;width:1px;}
+#line4{top:0px; left:477px;width:1px;}
+
+
+
+
+
+
+
+
