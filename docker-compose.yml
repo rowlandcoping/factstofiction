@@ -1,0 +1,17 @@
+services:
+  web:
+    build: .
+    container_name: factstofiction-web
+    restart: unless-stopped
+    ports:
+      - "8084:80"
+    volumes:
+      - ./:/var/www/html
+    env_file:
+      - .env
+    networks:
+      - shared-network
+
+networks:
+  shared-network:
+    external: true  # Use existing network
