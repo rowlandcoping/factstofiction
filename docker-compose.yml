@@ -1,6 +1,8 @@
 services:
   web:
-    build: .
+    build: 
+     context: .
+     target: prod
     container_name: factstofiction-web
     restart: unless-stopped
     env_file:

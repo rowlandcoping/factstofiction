@@ -1,5 +1,8 @@
 services:
   web:
+    build: 
+      context: .
+      target: prod
     ports:
       - "8084:80"
     volumes:
